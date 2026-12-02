@@ -1,0 +1,6 @@
+{
+  "name": "NEXCORE",
+  "description": "Hybrid Root & Shizuku Gaming Control & Game Space Mini OS with AI Tuning Advisor",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
